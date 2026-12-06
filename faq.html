@@ -1,165 +1,381 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FAQ &amp; Bedienungsanleitung – Kraken Grid &amp; Momentum Bot</title>
-  <style>
-    :root {
-      --bg: #0b1120;
-      --card: #111827;
-      --border: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --cyan: #38bdf8;
-      --purple: #a855f7;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ &amp; Bedienungsanleitung – Kraken Grid &amp; Momentum Bot</title>
+<style>
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top right, #1e1b4b, var(--bg) 55%);
-      color: var(--text);
-      line-height: 1.65;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+        margin: 0;
+        padding: 0;
+        line-height: 1.65;
     }
-    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-    header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 22px 0; border-bottom: 1px solid var(--border);
+    .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px 18px 48px;
     }
-    .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 18px; text-decoration: none; color: var(--text); }
-    .diamond {
-      width: 26px; height: 26px; border-radius: 7px;
-      background: linear-gradient(135deg, var(--cyan), var(--purple));
-      transform: rotate(45deg);
+    .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 14px 18px;
+        margin-bottom: 24px;
     }
-    .nav-actions { display: flex; gap: 10px; align-items: center; }
-    .btn-sm {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
-      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; text-decoration: none; font-size: 14px;
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #38bdf8;
     }
-    h1 { font-size: clamp(26px, 4vw, 38px); margin: 36px 0 12px; color: var(--cyan); }
-    .intro { color: var(--muted); margin-bottom: 32px; font-size: 16px; }
-    .section-card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 26px; margin-bottom: 24px;
+    .plan-pill {
+        background: linear-gradient(135deg, #2563eb, #9333ea);
+        color: #fff;
+        font-size: 11px;
+        padding: 3px 8px;
+        border-radius: 6px;
+        font-weight: bold;
     }
-    .section-card h2 { font-size: 20px; color: var(--cyan); margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
-    .item { margin-bottom: 16px; }
-    .item:last-child { margin-bottom: 0; }
-    .item h3 { font-size: 16px; color: #f8fafc; margin-bottom: 4px; }
-    .item p, .item ul { color: var(--muted); font-size: 14.5px; }
-    .item ul { padding-left: 20px; margin-top: 6px; }
-    .item li { margin-bottom: 6px; }
-    .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; color: #fff; }
-    .b-green { background: #16a34a; }
-    .b-orange { background: #d97706; }
-    .b-purple { background: #9333ea; }
-    .b-blue { background: #0284c7; }
-    .b-red { background: #dc2626; }
-    footer {
-      border-top: 1px solid var(--border); padding: 28px 0 44px;
-      font-size: 13px; color: var(--muted); margin-top: 40px;
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
     }
-  </style>
+    .btn-link, .btn-lang {
+        background: #0f172a;
+        color: #f8fafc;
+        border: 1px solid #475569;
+        padding: 8px 14px;
+        border-radius: 9px;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    .btn-link:hover, .btn-lang:hover {
+        background: #334155;
+        border-color: #38bdf8;
+    }
+    h1 {
+        color: #38bdf8;
+        font-size: 28px;
+        margin: 0 0 8px;
+    }
+    .subtitle {
+        color: #94a3b8;
+        font-size: 15px;
+        margin: 0 0 26px;
+    }
+    .section {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 22px;
+        margin-bottom: 20px;
+    }
+    .section h2 {
+        margin: 0 0 16px;
+        font-size: 20px;
+        color: #38bdf8;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 10px;
+    }
+    .section h3 {
+        margin: 18px 0 8px;
+        font-size: 16px;
+        color: #f8fafc;
+    }
+    .section h3:first-of-type {
+        margin-top: 4px;
+    }
+    p {
+        margin: 0 0 12px;
+        color: #cbd5e1;
+        font-size: 14px;
+    }
+    ul {
+        margin: 0 0 12px;
+        padding-left: 20px;
+    }
+    li {
+        margin-bottom: 9px;
+        color: #cbd5e1;
+        font-size: 14px;
+    }
+    li strong {
+        color: #f8fafc;
+    }
+    .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 6px;
+        font-size: 11px;
+        font-weight: bold;
+        color: #ffffff;
+        vertical-align: middle;
+        margin-right: 4px;
+    }
+    .badge-ok { background: #16a34a; }
+    .badge-wait { background: #d97706; }
+    .badge-mom { background: #9333ea; }
+    .badge-buy { background: #0284c7; }
+    .badge-stop { background: #dc2626; }
+    .badge-demo { background: #f59e0b; color: #0f172a; }
+    .tip-box {
+        background: #0f172a;
+        border-left: 4px solid #22c55e;
+        border-radius: 8px;
+        padding: 12px 14px;
+        margin-top: 12px;
+        font-size: 13px;
+        color: #cbd5e1;
+    }
+    .warn-box {
+        background: #0f172a;
+        border-left: 4px solid #f59e0b;
+        border-radius: 8px;
+        padding: 12px 14px;
+        margin-top: 12px;
+        font-size: 13px;
+        color: #fde68a;
+    }
+    .footer {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid #334155;
+        text-align: center;
+        font-size: 12px;
+        color: #94a3b8;
+    }
+    .footer a {
+        color: #38bdf8;
+        text-decoration: none;
+    }
+    .lang-en { display: none; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <a class="logo" href="index.html">
-        <div class="diamond"></div>
-        <span>KryptoBot Pro</span>
-      </a>
-      <div class="nav-actions">
-        <a class="btn-sm" href="index.html" data-de="← Zurück zur Startseite" data-en="← Back to Home">← Zurück zur Startseite</a>
-        <button class="btn-sm" onclick="toggleLang()">🌐 DE / EN</button>
-      </div>
-    </header>
+<div class="container">
 
-    <h1 data-de="📖 FAQ &amp; Bedienungsanleitung" data-en="📖 FAQ &amp; User Guide">📖 FAQ &amp; Bedienungsanleitung</h1>
-    <p class="intro" data-de="Alle Schaltflächen, Symbole, Statusmeldungen und Handelsregeln verständlich erklärt." data-en="All buttons, icons, status messages, and trading rules clearly explained.">Alle Schaltflächen, Symbole, Statusmeldungen und Handelsregeln verständlich erklärt.</p>
+    <div class="topbar">
+        <div class="brand">
+            <span>🤖 Kraken Grid &amp; Momentum Bot</span>
+            <span class="plan-pill">KryptoBot Pro</span>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="btn-link">
+                <span class="lang-de">← Zurück zur Startseite</span>
+                <span class="lang-en">← Back to Home</span>
+            </a>
+            <button type="button" class="btn-lang" id="langBtn" onclick="togglePageLang()">🌐 DE / EN</button>
+        </div>
+    </div>
 
-    <section class="section-card">
-      <h2 data-de="1. Sicherheit, API-Schlüssel &amp; Versionen" data-en="1. Security, API Keys &amp; Editions">1. Sicherheit, API-Schlüssel &amp; Versionen</h2>
-      <div class="item">
-        <h3 data-de="Wie sicher ist mein Geld?" data-en="How safe are my funds?">Wie sicher ist mein Geld?</h3>
-        <p data-de="Der Bot läuft zu 100 % lokal auf Ihrem Windows-PC. Ihre API-Keys verlassen niemals Ihren Rechner. Bei Kraken aktivieren Sie nur Lese- und Handelsrechte – Auszahlungen („Withdraw Funds“) bleiben deaktiviert." data-en="The bot runs 100% locally on your Windows PC. Your API keys never leave your computer. On Kraken, you only enable read and trade permissions – 'Withdraw Funds' remains disabled.">Der Bot läuft zu 100 % lokal auf Ihrem Windows-PC. Ihre API-Keys verlassen niemals Ihren Rechner. Bei Kraken aktivieren Sie nur Lese- und Handelsrechte – Auszahlungen („Withdraw Funds“) bleiben deaktiviert.</p>
-      </div>
-      <div class="item">
-        <h3 data-de="Unterschied zwischen Demo, Lite und Pro" data-en="Difference between Demo, Lite, and Pro">Unterschied zwischen Demo, Lite und Pro</h3>
-        <ul>
-          <li data-de="<strong>Lite (Demo-Modus):</strong> Kostenloser Test mit Spielgeld – inklusive aller 8 Start-Coins, bis zu 6 Paketen und ⚡ Momentum-Modul (15 % Reserve)." data-en="<strong>Lite (Demo Mode):</strong> Free testing with virtual balance – includes all 8 starter coins, up to 6 packages, and ⚡ Momentum module (15% reserve)."><strong>Lite (Demo-Modus):</strong> Kostenloser Test mit Spielgeld – inklusive aller 8 Start-Coins, bis zu 6 Paketen und ⚡ Momentum-Modul (15 % Reserve).</li>
-          <li data-de="<strong>Lite (Echt-Modus):</strong> Kostenloser Live-Handel für BTC/EUR &amp; ETH/EUR, maximal 2 parallele Pakete, ohne Momentum." data-en="<strong>Lite (Live Mode):</strong> Free live trading for BTC/EUR &amp; ETH/EUR, max. 2 parallel packages, without Momentum."><strong>Lite (Echt-Modus):</strong> Kostenloser Live-Handel für BTC/EUR &amp; ETH/EUR, maximal 2 parallele Pakete, ohne Momentum.</li>
-          <li data-de="<strong>Pro-Version (59,00 € einmalig):</strong> Bis zu 25 parallele Pakete, alle Kraken-Handelspaare, ⚡ Momentum-Lift, 🎯 Profit-Lock Trailing-Stop, 🏛️ § 23 EStG-Steuertresor &amp; Sounds." data-en="<strong>Pro Edition (€59.00 one-time):</strong> Up to 25 parallel packages, all Kraken pairs, ⚡ Momentum-Lift, 🎯 Profit-Lock Trailing Stop, 🏛️ Automated Tax Vault &amp; Sounds."><strong>Pro-Version (59,00 € einmalig):</strong> Bis zu 25 parallele Pakete, alle Kraken-Handelspaare, ⚡ Momentum-Lift, 🎯 Profit-Lock Trailing-Stop, 🏛️ § 23 EStG-Steuertresor &amp; Sounds.</li>
-        </ul>
-      </div>
-    </section>
+    <!-- DEUTSCH -->
+    <div class="lang-de">
+        <h1>📖 FAQ &amp; Bedienungsanleitung</h1>
+        <p class="subtitle">Alle Schaltflächen, Symbole, Statusmeldungen und Handelsregeln verständlich erklärt.</p>
 
-    <section class="section-card">
-      <h2 data-de="2. Obere Schaltflächen (Topbar)" data-en="2. Top Navigation Buttons">2. Obere Schaltflächen (Topbar)</h2>
-      <div class="item">
-        <ul>
-          <li data-de="<strong>💎 Upgrade auf Pro:</strong> Öffnet den Checkout-Link und das Eingabefeld für Ihre Stripe-Belegnummer oder Kauf-E-Mail zur Sofort-Freischaltung." data-en="<strong>💎 Upgrade to Pro:</strong> Opens the checkout link and activation input for your Stripe receipt number or purchase email."><strong>💎 Upgrade auf Pro:</strong> Öffnet den Checkout-Link und das Eingabefeld für Ihre Stripe-Belegnummer oder Kauf-E-Mail zur Sofort-Freischaltung.</li>
-          <li data-de="<strong>🔗 Kraken verbinden:</strong> Startet den 3-Schritte-Assistenten für Ihre Kraken-API-Schlüssel." data-en="<strong>🔗 Connect Kraken:</strong> Opens the 3-step setup wizard for your Kraken API keys."><strong>🔗 Kraken verbinden:</strong> Startet den 3-Schritte-Assistenten für Ihre Kraken-API-Schlüssel.</li>
-          <li data-de="<strong>🔊 Sound AN / AUS (Pro):</strong> Spielt bei Gewinnverkäufen einen Erfolgston ab." data-en="<strong>🔊 Sound ON / OFF (Pro):</strong> Plays an audio alert on profitable sales."><strong>🔊 Sound AN / AUS (Pro):</strong> Spielt bei Gewinnverkäufen einen Erfolgston ab.</li>
-          <li data-de="<strong>🛠️ Entwickleroptionen:</strong> Profi-Einstellungen für Trailing-Abstand, Momentum-Schwelle, Steuersatz und den gesamten Kraken-Marktkatalog." data-en="<strong>🛠️ Developer Options:</strong> Pro fine-tuning for trailing distance, momentum threshold, tax rate, and the full Kraken market catalog."><strong>🛠️ Entwickleroptionen:</strong> Profi-Einstellungen für Trailing-Abstand, Momentum-Schwelle, Steuersatz und den gesamten Kraken-Marktkatalog.</li>
-          <li data-de="<strong>🔄 Demo Reset:</strong> Setzt das Demokonto auf ein frei wählbares Startguthaben (€) zurück." data-en="<strong>🔄 Demo Reset:</strong> Resets the demo account to a custom starting balance (€)."><strong>🔄 Demo Reset:</strong> Setzt das Demokonto auf ein frei wählbares Startguthaben (€) zurück.</li>
-          <li data-de="<strong>🟡 DEMO-MODUS / 🔴 ECHT-MODUS:</strong> Hauptschalter zwischen risikofreier Simulation und echtem Kraken-Handel." data-en="<strong>🟡 DEMO MODE / 🔴 LIVE MODE:</strong> Main switch between risk-free simulation and real Kraken trading."><strong>🟡 DEMO-MODUS / 🔴 ECHT-MODUS:</strong> Hauptschalter zwischen risikofreier Simulation und echtem Kraken-Handel.</li>
-        </ul>
-      </div>
-    </section>
-    <section class="section-card">
-      <h2 data-de="3. Statusmeldungen &amp; Symbole: Was macht der Bot warum?" data-en="3. Status Messages &amp; Icons: What is the Bot Doing &amp; Why?">3. Statusmeldungen &amp; Symbole: Was macht der Bot warum?</h2>
-      <div class="item">
-        <h3 data-de="Scanner-Status (oben rechts neben dem Scanner-Titel)" data-en="Scanner Status (top right of scanner table)">Scanner-Status (oben rechts neben dem Scanner-Titel)</h3>
-        <ul>
-          <li data-de="<strong>SCAN:</strong> Der Bot analysiert aktuell alle ausgewählten Handelspaare." data-en="<strong>SCAN:</strong> The bot is actively analyzing all selected trading pairs."><strong>SCAN:</strong> Der Bot analysiert aktuell alle ausgewählten Handelspaare.</li>
-          <li data-de="<strong>WAIT (0/6) oder WAIT (2/2):</strong> Alle Paket-Plätze sind voll, das freie Guthaben liegt unter der Mindest-Order oder der Bot wartet auf einen günstigen Rücksetzer (Dip)." data-en="<strong>WAIT (0/6) or WAIT (2/2):</strong> All package slots are full, free funds are below min. order, or the bot is waiting for a favorable dip."><strong>WAIT (0/6) oder WAIT (2/2):</strong> Alle Paket-Plätze sind voll, das freie Guthaben liegt unter der Mindest-Order oder der Bot wartet auf einen günstigen Rücksetzer (Dip).</li>
-          <li data-de="<strong>SELL ONLY:</strong> Kauf-Stopp ist aktiv – es werden nur noch bestehende Pakete verkauft." data-en="<strong>SELL ONLY:</strong> Buying is paused – only existing packages are managed and sold."><strong>SELL ONLY:</strong> Kauf-Stopp ist aktiv – es werden nur noch bestehende Pakete verkauft.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <h3 data-de="Badges in der Markt-Scanner-Tabelle" data-en="Badges in the Market Scanner Table">Badges in der Markt-Scanner-Tabelle</h3>
-        <ul>
-          <li data-de="<span class='badge b-green'>GRID OK</span> Trend und Spread passen. Der Bot kauft automatisch, sobald der Kurs mindestens <strong>0,25 % unter sein 1-Stunden-Hoch</strong> zurücksetzt (Dip-Schutz)." data-en="<span class='badge b-green'>GRID OK</span> Trend and spread are healthy. The bot buys automatically once price dips at least <strong>0.25% below its 1h high</strong>."><span class='badge b-green'>GRID OK</span> Trend und Spread passen. Der Bot kauft automatisch, sobald der Kurs mindestens <strong>0,25 % unter sein 1-Stunden-Hoch</strong> zurücksetzt (Dip-Schutz).</li>
-          <li data-de="<span class='badge b-orange'>WAIT</span> Marktbedingungen für diesen Coin sind aktuell ungünstig (Abwärtstrend, hoher Spread oder zu wenig Bewegung). Der Bot schützt Ihr Kapital." data-en="<span class='badge b-orange'>WAIT</span> Market conditions are currently unfavorable (downtrend, high spread, or low volatility). Your capital is protected."><span class='badge b-orange'>WAIT</span> Marktbedingungen für diesen Coin sind aktuell ungünstig (Abwärtstrend, hoher Spread oder zu wenig Bewegung). Der Bot schützt Ihr Kapital.</li>
-          <li data-de="<span class='badge b-purple'>⚡ LIFT</span> Ausbruchs-Signal! Starker 15-Minuten-Anstieg mit mindestens 1,8-fachem Handelsvolumen. Im Pro- und Demo-Modus kauft das Momentum-Modul sofort ein." data-en="<span class='badge b-purple'>⚡ LIFT</span> Breakout signal! Strong 15-minute surge with at least 1.8x volume. In Pro and Demo mode, the Momentum module enters immediately."><span class='badge b-purple'>⚡ LIFT</span> Ausbruchs-Signal! Starker 15-Minuten-Anstieg mit mindestens 1,8-fachem Handelsvolumen. Im Pro- und Demo-Modus kauft das Momentum-Modul sofort ein.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <h3 data-de="Symbole bei gehaltenen Paketen" data-en="Icons in Held Packages">Symbole bei gehaltenen Paketen</h3>
-        <ul>
-          <li data-de="<span class='badge b-blue'>GRID</span> / <span class='badge b-purple'>⚡ MOMENTUM</span> Zeigt an, welche Strategie das Paket eröffnet hat." data-en="<span class='badge b-blue'>GRID</span> / <span class='badge b-purple'>⚡ MOMENTUM</span> Shows which engine opened the package."><span class='badge b-blue'>GRID</span> / <span class='badge b-purple'>⚡ MOMENTUM</span> Zeigt an, welche Strategie das Paket eröffnet hat.</li>
-          <li data-de="<strong>▲ / ▬ / ▼ (Tendenz):</strong> Zeigt die kurzfristige Kursrichtung der letzten Sekunden." data-en="<strong>▲ / ▬ / ▼ (Trend):</strong> Shows the short-term price direction over the last few seconds."><strong>▲ / ▬ / ▼ (Tendenz):</strong> Zeigt die kurzfristige Kursrichtung der letzten Sekunden.</li>
-          <li data-de="<span class='badge b-red'>🛑 Shut Down</span> Sofortiger Markt-Notverkauf dieses Pakets zum aktuellen Kurs." data-en="<span class='badge b-red'>🛑 Shut Down</span> Immediate market sell of this package at current price."><span class='badge b-red'>🛑 Shut Down</span> Sofortiger Markt-Notverkauf dieses Pakets zum aktuellen Kurs.</li>
-        </ul>
-      </div>
-    </section>
+        <div class="section">
+            <h2>1. Sicherheit, API-Schlüssel &amp; Versionen</h2>
 
-    <section class="section-card">
-      <h2 data-de="4. Häufige Fragen zum Live-Betrieb" data-en="4. Common Live Trading Questions">4. Häufige Fragen zum Live-Betrieb</h2>
-      <div class="item">
-        <h3 data-de="Warum steht mein Freies Guthaben nach einem Kauf auf 0,00 €?" data-en="Why does Available Balance show €0.00 after a buy?">Warum steht mein Freies Guthaben nach einem Kauf auf 0,00 €?</h3>
-        <p data-de="Nach jedem Kauf platziert der Bot direkt eine Limit-Verkaufsorder auf Kraken. Dadurch steckt Ihr Kapital im offenen Paket und wird erst nach dem Verkauf wieder unter „Freies Guthaben“ angezeigt." data-en="After every buy, the bot immediately places a limit sell order on Kraken. Your funds are held in that open package and return to 'Available Balance' once sold.">Nach jedem Kauf platziert der Bot direkt eine Limit-Verkaufsorder auf Kraken. Dadurch steckt Ihr Kapital im offenen Paket und wird erst nach dem Verkauf wieder unter „Freies Guthaben“ angezeigt.</p>
-      </div>
-      <div class="item">
-        <h3 data-de="Was passiert bei längeren Haltezeiten?" data-en="What happens during longer holding times?">Was passiert bei längeren Haltezeiten?</h3>
-        <p data-de="Hält ein Grid-Paket länger als 12 Stunden (Momentum: 2 Stunden), senkt der Bot das Verkaufsziel automatisch auf Break-Even (kostendeckend inkl. Gebühren), um Kapital schneller wieder freizumachen." data-en="If a grid package is held longer than 12 hours (Momentum: 2 hours), the bot automatically lowers the target price to break-even (covering fees) to free up capital faster.">Hält ein Grid-Paket länger als 12 Stunden (Momentum: 2 Stunden), senkt der Bot das Verkaufsziel automatisch auf Break-Even (kostendeckend inkl. Gebühren), um Kapital schneller wieder freizumachen.</p>
-      </div>
-    </section>
+            <h3>Wie sicher ist mein Geld?</h3>
+            <p>Der Bot läuft zu <strong>100 % lokal auf Ihrem Windows-PC</strong> und speichert alle Einstellungen, Schlüssel und Handelsdaten ausschließlich auf Ihrem eigenen Rechner. Ihre API-Keys verlassen niemals Ihren Computer. Bei Kraken aktivieren Sie nur Lese- und Handelsrechte – <strong>Auszahlungen („Withdraw Funds“) bleiben deaktiviert</strong>.</p>
 
-    <footer>
-      <strong>Impressum / Legal Notice:</strong> Lars Georgi • Regina-Ullmann-Str. 69, 81927 München • E-Mail: Kryptobotpro@gmail.com
-    </footer>
-  </div>
+            <h3>Getrennte Profile für Demo- und Echtgeld-Modus</h3>
+            <p>Demo- und Echtgeld-Modus sind technisch vollständig voneinander getrennt:</p>
+            <ul>
+                <li><strong>Eigene Einstellungen:</strong> Änderungen an Paketgröße, Gewinnziel oder Handelspaaren im Demo-Modus verändern niemals Ihre Echtgeld-Einstellungen und umgekehrt.</li>
+                <li><strong>Sicherheits-Stopp beim Umschalten:</strong> Sobald Sie vom Demo-Modus in den <span class="badge badge-stop">🔴 ECHT-MODUS</span> wechseln, startet der Bot aus Sicherheitsgründen automatisch im Betriebsmodus <span class="badge badge-stop">🔴 PAUSE (Komplett-Stopp)</span>. So können Sie in Ruhe alle Einstellungen prüfen, bevor der Bot echte Orders an Kraken sendet.</li>
+            </ul>
 
-  <script>
-    let lang = 'de';
-    function toggleLang() {
-      lang = lang === 'de' ? 'en' : 'de';
-      document.querySelectorAll('[data-de]').forEach(el => {
-        el.innerHTML = el.getAttribute('data-' + lang);
-      });
+            <h3>Unterschied zwischen Demo, Lite und Pro</h3>
+            <ul>
+                <li><strong>Lite (Demo-Modus):</strong> Kostenloser Test mit Spielgeld – inklusive aller 8 Start-Coins, bis zu 6 parallelen Paketen und aktiviertem ⚡ Momentum-Modul (15 % Reserve).</li>
+                <li><strong>Lite (Echt-Modus):</strong> Kostenloser Live-Handel für <strong>BTC/EUR &amp; ETH/EUR</strong>, maximal <strong>2 parallele Pakete</strong>, ohne Momentum-Modul.</li>
+                <li><strong>Pro-Version (59,00 € einmalig):</strong> Bis zu <strong>25 parallele Pakete</strong>, alle Kraken-Handelspaare frei wählbar, ⚡ Momentum-Lift, 🎯 Profit-Lock Trailing-Stop, 🏛️ § 23 EStG-Steuertresor &amp; Sound-Effekte.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>2. Obere Schaltflächen (Topbar)</h2>
+            <ul>
+                <li><strong>💎 Upgrade auf Pro:</strong> Öffnet den Stripe-Checkout-Link sowie das Eingabefeld für Ihre Stripe-Belegnummer oder Kauf-E-Mail zur sofortigen Freischaltung.</li>
+                <li><strong>🔗 Kraken verbinden:</strong> Startet den 3-Schritte-Assistenten zum Prüfen und lokalen Speichern Ihrer Kraken-API-Schlüssel.</li>
+                <li><strong>🔄 Wallet-Sync (im Echt-Modus):</strong> Synchronisiert Ihr Kraken-Konto sofort manuell mit dem Bot. Verwaiste, nicht mehr aktive Kauf-Orders werden storniert und unverwaltete Coins (ab 1,00 € Gegenwert) automatisch als aktive Verkaufs-Pakete in den Bot übernommen.</li>
+                <li><strong>🔊 Sound AN / AUS (Pro):</strong> Spielt bei Gewinnverkäufen („Ca-Ching!“) oder Verlustverkäufen einen akustischen Hinweis ab.</li>
+                <li><strong>🛠️ Entwickleroptionen:</strong> Profi-Feintuning für Trailing-Abstand, Momentum-Reserve, Momentum-Impuls, Steuersatz sowie den gesamten Kraken-Marktkatalog (EUR, USDC, USDT).</li>
+                <li><strong>🔄 Demo Reset:</strong> Setzt das Demokonto auf ein frei wählbares Startguthaben (€) zurück und löscht die bisherige Demo-Historie.</li>
+                <li><strong><span class="badge badge-demo">🟡 DEMO-MODUS</span> / <span class="badge badge-stop">🔴 ECHT-MODUS</span>:</strong> Hauptschalter zwischen risikofreier Simulation und echtem Kraken-Handel (wechselt bei Aktivierung des Echt-Modus automatisch in den sicheren Stopp-Modus).</li>
+                <li><strong>🌐 DE / EN:</strong> Schaltet die gesamte Benutzeroberfläche sowie die Rechtstexte live zwischen Deutsch und Englisch um.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3. Statusmeldungen &amp; Symbole: Was macht der Bot warum?</h2>
+
+            <h3>Scanner-Status (oben rechts neben dem Scanner-Titel)</h3>
+            <ul>
+                <li><strong>SCAN:</strong> Der Bot analysiert aktuell alle ausgewählten Handelspaare.</li>
+                <li><strong>WAIT (0/6) oder WAIT (2/2):</strong> Alle Paket-Plätze sind belegt, das freie Guthaben liegt unter der Mindest-Order oder der Bot wartet auf einen günstigen Rücksetzer (Dip).</li>
+                <li><strong>SELL ONLY:</strong> Kauf-Stopp ist aktiv – es werden keine neuen Coins gekauft, sondern nur noch bestehende Pakete verwaltet und verkauft.</li>
+                <li><strong>PAUSE:</strong> Der Bot ist komplett pausiert (auch automatisch direkt nach dem Wechsel in den Echt-Modus).</li>
+            </ul>
+
+            <h3>Badges in der Markt-Scanner-Tabelle</h3>
+            <ul>
+                <li><span class="badge badge-ok">GRID OK</span> Trend und Spread passen. Der Bot kauft automatisch, sobald der Kurs mindestens <strong>0,25 % unter sein 1-Stunden-Hoch</strong> zurücksetzt (Dip-Schutz).</li>
+                <li><span class="badge badge-wait">WAIT</span> Die Marktbedingungen für diesen Coin sind aktuell ungünstig (Abwärtstrend, hoher Spread oder zu geringe Schwankung). Der Bot schützt Ihr Kapital.</li>
+                <li><span class="badge badge-mom">⚡ LIFT</span> Ausbruchs-Signal! Starker 15-Minuten-Anstieg mit mindestens 1,8-fachem Handelsvolumen. Im Pro- und Demo-Modus kauft das Momentum-Modul sofort ein.</li>
+            </ul>
+
+            <h3>Symbole bei gehaltenen Paketen &amp; Aktivitäten</h3>
+            <ul>
+                <li><span class="badge badge-buy">GRID</span> / <span class="badge badge-mom">⚡ MOMENTUM</span> Zeigt an, welche Strategie das Paket eröffnet hat.</li>
+                <li><span class="badge badge-stop">SYNC_UEBERNAHME</span> Kennzeichnet in den Aktivitäten Coins, die auf Ihrem Kraken-Konto lagen und vom <strong>Wallet-Sync</strong> automatisch in die Verwaltung des Bots übernommen wurden.</li>
+                <li><strong>▲ / ▬ / ▼ (Tendenz):</strong> Zeigt die kurzfristige Kursrichtung der letzten Sekunden an.</li>
+                <li><span class="badge badge-stop">🛑 Shut Down</span> Storniert eine eventuell offene Limit-Verkaufsorder auf Kraken und führt einen sofortigen Markt-Notverkauf des Pakets durch.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>4. Häufige Fragen zum Live-Betrieb</h2>
+
+            <h3>Warum steht mein Freies Guthaben nach einem Kauf auf 0,00 €?</h3>
+            <p>Sobald der Bot eine Limit-Kauforder platziert oder nach dem Kauf eine Limit-Verkaufsorder auf Kraken einstellt, reserviert Kraken diesen Euro- oder Coin-Betrag für die laufende Order. Erst nach Abschluss des Verkaufs steht der Betrag wieder unter <strong>„Freies Guthaben“</strong> zur Verfügung.</p>
+
+            <h3>Was passiert, wenn eine Kauf-Order nach 10 Minuten nicht ausgeführt wird?</h3>
+            <p>Offene Limit-Kauforders werden nach <strong>10 Minuten</strong> automatisch storniert, damit kein Kapital dauerhaft blockiert bleibt. Wurde die Order kurz vor Ablauf ganz oder teilweise auf Kraken ausgeführt, übernimmt der Bot die gekauften Coins automatisch als aktives Paket und platziert die Verkaufsorder.</p>
+
+            <h3>Was passiert bei längeren Haltezeiten?</h3>
+            <p>Hält ein Grid-Paket länger als <strong>12 Stunden</strong> (Momentum-Pakete: <strong>2 Stunden</strong>), senkt der Bot das Verkaufsziel automatisch auf <strong>Break-Even</strong> (kostendeckend inkl. 0,16 % Kraken-Gebühren), um gebundenes Kapital schneller wieder für neue Chancen freizumachen.</p>
+
+            <h3>Wie funktionieren Updates der Software?</h3>
+            <p>Beim Start prüft die App automatisch, ob eine neue Version verfügbar ist, und bietet die Installation per Klick an. Ihre <strong>Pro-Lizenz, Kraken-API-Schlüssel, Einstellungen und laufenden Kraken-Orders</strong> bleiben bei jedem Update vollständig erhalten.</p>
+
+            <div class="tip-box">
+                <strong>💡 Tipp:</strong> Nutzen Sie nach manuellen Käufen auf Kraken oder nach einer Neuinstallation im Echt-Modus einmalig den Button <strong>„🔄 Wallet-Sync“</strong> oben in der Leiste, damit vorhandene Coins sofort mit einem Verkaufsziel ausgestattet werden.
+            </div>
+        </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="lang-en">
+        <h1>📖 FAQ &amp; User Manual</h1>
+        <p class="subtitle">All buttons, icons, status messages, and trading rules clearly explained.</p>
+
+        <div class="section">
+            <h2>1. Security, API Keys &amp; Editions</h2>
+
+            <h3>How safe are my funds?</h3>
+            <p>The bot runs <strong>100% locally on your Windows PC</strong> and stores all settings, keys, and trade logs exclusively on your own machine. Your API keys never leave your computer. On Kraken, you only enable read and trading permissions – <strong>"Withdraw Funds" remains disabled</strong>.</p>
+
+            <h3>Separate Profiles for Demo and Live Mode</h3>
+            <p>Demo mode and Live mode are technically completely separated from each other:</p>
+            <ul>
+                <li><strong>Independent Settings:</strong> Changes to package size, profit targets, or trading pairs in Demo mode never overwrite your Live settings and vice versa.</li>
+                <li><strong>Safety Stop on Mode Switch:</strong> Whenever you switch from Demo mode to <span class="badge badge-stop">🔴 LIVE MODE</span>, the bot automatically starts in <span class="badge badge-stop">🔴 PAUSED (Full Stop)</span> mode. This lets you review all settings safely before any real orders are sent to Kraken.</li>
+            </ul>
+
+            <h3>Difference Between Demo, Lite, and Pro</h3>
+            <ul>
+                <li><strong>Lite (Demo Mode):</strong> Free simulation with virtual funds – includes all 8 starter coins, up to 6 parallel packages, and the ⚡ Momentum module (15% reserve).</li>
+                <li><strong>Lite (Live Mode):</strong> Free live trading for <strong>BTC/EUR &amp; ETH/EUR</strong>, up to <strong>2 parallel packages</strong>, without Momentum module.</li>
+                <li><strong>Pro Version (€59.00 one-time):</strong> Up to <strong>25 parallel packages</strong>, all Kraken trading pairs unlocked, ⚡ Momentum-Lift, 🎯 Profit-Lock Trailing Stop, 🏛️ Tax Vault &amp; sound alerts.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>2. Top Bar Controls</h2>
+            <ul>
+                <li><strong>💎 Upgrade to Pro:</strong> Opens the Stripe checkout link and the input field for your Stripe receipt number or purchase email for instant activation.</li>
+                <li><strong>🔗 Connect Kraken:</strong> Launches the 3-step wizard to test and locally store your Kraken API keys.</li>
+                <li><strong>🔄 Wallet-Sync (in Live Mode):</strong> Manually synchronizes your Kraken account with the bot immediately. Orphaned open buy orders are canceled and unmanaged coins (worth €1.00 or more) are automatically adopted as active sell packages.</li>
+                <li><strong>🔊 Sound ON / OFF (Pro):</strong> Plays an audio chime on profitable sales ("Ca-Ching!") or loss exits.</li>
+                <li><strong>🛠️ Developer Options:</strong> Pro fine-tuning for trailing distance, momentum reserve, momentum trigger, tax rate, and the full Kraken market catalog (EUR, USDC, USDT).</li>
+                <li><strong>🔄 Demo Reset:</strong> Resets your demo account to a custom starting balance (€) and clears previous demo history.</li>
+                <li><strong><span class="badge badge-demo">🟡 DEMO MODE</span> / <span class="badge badge-stop">🔴 LIVE MODE</span>:</strong> Main toggle between risk-free simulation and real Kraken trading (automatically sets Live mode to safe PAUSED state upon switching).</li>
+                <li><strong>🌐 DE / EN:</strong> Switches the entire user interface and legal texts live between German and English.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3. Status Messages &amp; Badges</h2>
+
+            <h3>Scanner Status (top right next to the scanner title)</h3>
+            <ul>
+                <li><strong>SCAN:</strong> The bot is currently analyzing all selected trading pairs.</li>
+                <li><strong>WAIT (0/6) or WAIT (2/2):</strong> All package slots are occupied, available balance is below the minimum order size, or the bot is waiting for a favorable dip.</li>
+                <li><strong>SELL ONLY:</strong> Buying is paused – no new coins are purchased, only existing packages are managed and sold.</li>
+                <li><strong>PAUSE:</strong> The bot is completely paused (including automatically right after switching to Live mode).</li>
+            </ul>
+
+            <h3>Badges in the Market Scanner Table</h3>
+            <ul>
+                <li><span class="badge badge-ok">GRID OK</span> Trend and spread are healthy. The bot buys automatically as soon as price pulls back at least <strong>0.25% below its 1-hour high</strong> (dip protection).</li>
+                <li><span class="badge badge-wait">WAIT</span> Market conditions for this coin are currently unfavorable (downtrend, wide spread, or low volatility). The bot protects your capital.</li>
+                <li><span class="badge badge-mom">⚡ LIFT</span> Breakout signal! Strong 15-minute surge with at least 1.8x average trading volume. Active in Pro and Demo mode.</li>
+            </ul>
+
+            <h3>Held Packages &amp; Activity Badges</h3>
+            <ul>
+                <li><span class="badge badge-buy">GRID</span> / <span class="badge badge-mom">⚡ MOMENTUM</span> Shows which strategy opened the package.</li>
+                <li><span class="badge badge-stop">SYNC_UEBERNAHME</span> Marks coins in the activity log that were sitting on your Kraken account and were automatically adopted by <strong>Wallet-Sync</strong>.</li>
+                <li><strong>▲ / ▬ / ▼ (Trend):</strong> Shows the short-term price direction over the last few seconds.</li>
+                <li><span class="badge badge-stop">🛑 Shut Down</span> Cancels any open limit sell order on Kraken and executes an immediate market emergency sell.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>4. Frequently Asked Questions (Live Trading)</h2>
+
+            <h3>Why does my Available Balance show €0.00 after a purchase?</h3>
+            <p>Whenever the bot places a limit buy order or a limit sell order on Kraken, Kraken reserves those EUR or coin funds for the active order. Once the sell order fills, the proceeds appear again under <strong>"Available Balance"</strong>.</p>
+            <h3>What happens if a buy order is not filled within 10 minutes?</h3>
+            <p>Open limit buy orders are automatically canceled after <strong>10 minutes</strong> so capital does not stay locked indefinitely. If the order was partially or fully filled just before cancellation, the bot automatically adopts the filled coins as an active package and places the sell order.</p>
+
+            <h3>What happens during longer holding periods?</h3>
+            <p>If a Grid package is held longer than <strong>12 hours</strong> (Momentum packages: <strong>2 hours</strong>), the bot automatically lowers the target price to <strong>Break-Even</strong> (covering 0.16% Kraken fees) to free up capital faster.</p>
+
+            <h3>How do software updates work?</h3>
+            <p>At startup, the app automatically checks for a newer release and offers one-click installation. Your <strong>Pro license, Kraken API keys, settings, and active Kraken orders</strong> remain completely intact across updates.</p>
+
+            <div class="tip-box">
+                <strong>💡 Tip:</strong> After manual purchases on Kraken or after reinstalling in Live mode, click <strong>"🔄 Wallet-Sync"</strong> in the top bar so existing coins are immediately assigned a profit target.
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <strong>Impressum / Legal Notice:</strong> Lars Georgi &bull; Regina-Ullmann-Str. 69, 81927 München &bull; E-Mail: <a href="mailto:Kryptobotpro@gmail.com">Kryptobotpro@gmail.com</a>
+    </div>
+</div>
+
+<script>
+    let pageLang = 'de';
+    function togglePageLang() {
+        pageLang = pageLang === 'de' ? 'en' : 'de';
+        document.documentElement.lang = pageLang;
+        document.querySelectorAll('.lang-de').forEach(function(el) {
+            el.style.display = pageLang === 'de' ? 'block' : 'none';
+        });
+        document.querySelectorAll('.lang-en').forEach(function(el) {
+            el.style.display = pageLang === 'en' ? 'block' : 'none';
+        });
+        document.getElementById('langBtn').innerText = pageLang === 'de' ? '🌐 DE / EN' : '🌐 EN / DE';
     }
-  </script>
+</script>
 </body>
 </html>
