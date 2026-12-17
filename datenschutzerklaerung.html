@@ -1,34 +1,233 @@
-<h2>Datenschutzerklärung</h2>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung / Privacy Policy – Kraken Grid &amp; Momentum Bot</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --sub: #94a3b8;
+      --cyan: #38bdf8;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1e1b4b, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px 16px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 20px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; color: var(--cyan); }
+    .brand-pill {
+      background: linear-gradient(135deg, #2563eb, #9333ea); color: #fff;
+      font-size: 11px; padding: 3px 9px; border-radius: 6px; font-weight: 700;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-btn {
+      background: #1e293b; color: var(--text); border: 1px solid #334155;
+      padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 700;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      transition: 0.15s ease;
+    }
+    .nav-btn:hover { background: #334155; }
+    .page-header { margin-bottom: 24px; }
+    .page-header h1 { font-size: clamp(26px, 4vw, 34px); color: var(--text); margin-bottom: 6px; }
+    .page-header p { color: var(--sub); font-size: 15px; }
+    .section-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px 24px; margin-bottom: 16px;
+    }
+    .section-card h2 {
+      font-size: 18px; color: var(--cyan); margin-bottom: 10px;
+    }
+    .section-card p, .section-card li {
+      color: var(--muted); font-size: 14.5px;
+    }
+    .section-card p + p { margin-top: 10px; }
+    .section-card ul {
+      margin-top: 8px; padding-left: 20px;
+    }
+    .section-card li { margin-bottom: 6px; }
+    a.ext-link { color: var(--cyan); text-decoration: underline; }
+    footer {
+      margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border);
+      text-align: center; font-size: 13px; color: var(--sub);
+    }
+    .lang-en { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span>🤖 Kraken Grid &amp; Momentum Bot</span>
+        <span class="brand-pill">KryptoBot Pro</span>
+      </div>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-btn">
+          <span class="lang-de">← Zurück zur Startseite</span>
+          <span class="lang-en">← Back to Home</span>
+        </a>
+        <button type="button" class="nav-btn" onclick="toggleLang()">🌐 DE / EN</button>
+      </div>
+    </div>
 
-<h3>1. Verantwortlicher</h3>
-<p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br>
-Lars Georgi<br>
-Regina-Ullmann-Str. 69<br>
-81927 München, Deutschland<br>
-E-Mail: Kryptobotpro@gmail.com</p>
+    <div class="page-header">
+      <h1>
+        <span class="lang-de">🔒 Datenschutzerklärung</span>
+        <span class="lang-en">🔒 Privacy Policy</span>
+      </h1>
+      <p>
+        <span class="lang-de">Transparente Informationen zur 100 % lokalen Datenverarbeitung und zur Nutzung dieser Website.</span>
+        <span class="lang-en">Transparent information on 100% local data processing and the use of this website.</span>
+      </p>
+    </div>
 
-<h3>2. Hosting über GitHub Pages</h3>
-<p>Diese Website wird über <strong>GitHub Pages</strong> bereitgestellt, einen Dienst der GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (bzw. für Nutzer im EWR: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).</p>
-<p>Beim Aufruf dieser Website erfasst GitHub automatisiert technische Verbindungsdaten (sogenannte Server-Logfiles), darunter Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs, Browsertyp sowie das verwendete Betriebssystem. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website). GitHub ist unter dem EU-U.S. Data Privacy Framework zertifiziert.</p>
+    <!-- 1. Verantwortlicher -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">1. Verantwortlicher</span>
+        <span class="lang-en">1. Data Controller</span>
+      </h2>
+      <div class="lang-de">
+        <p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+        <p>
+          <strong>Lars Georgi</strong><br />
+          Regina-Ullmann-Str. 69<br />
+          81927 München, Deutschland<br />
+          E-Mail: <a href="mailto:Kryptobotpro@gmail.com" class="ext-link">Kryptobotpro@gmail.com</a>
+        </p>
+      </div>
+      <div class="lang-en">
+        <p>The data controller within the meaning of the General Data Protection Regulation (GDPR) is:</p>
+        <p>
+          <strong>Lars Georgi</strong><br />
+          Regina-Ullmann-Str. 69<br />
+          81927 Munich, Germany<br />
+          Email: <a href="mailto:Kryptobotpro@gmail.com" class="ext-link">Kryptobotpro@gmail.com</a>
+        </p>
+      </div>
+    </div>
 
-<h3>3. Kaufabwicklung über Stripe (Starter- oder Pro-Lizenz)</h3>
-<p>Für den Erwerb der Starter- oder Pro-Lizenz nutzen wir den Zahlungsdienstleister <strong>Stripe</strong> (Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Irland). Wenn Sie auf den Button zum Kauf der Starter- oder Pro-Lizenz klicken, werden Sie auf eine externe Bezahlseite (Stripe Checkout) weitergeleitet.</p>
-<p>Dort werden Ihre Zahlungsdaten sowie Ihre E-Mail-Adresse (zur Zustellung der Rechnung und Zuordnung der Lizenz) direkt durch Stripe verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Wir selbst speichern auf dieser Website keine Kreditkarten- oder Bankdaten. Weitere Informationen finden Sie in der Datenschutzerklärung von Stripe: <a href="https://stripe.com" target="_blank" rel="noopener">https://stripe.com</a>.</p>
+    <!-- 2. Hosting über GitHub Pages -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">2. Hosting über GitHub Pages</span>
+        <span class="lang-en">2. Hosting via GitHub Pages</span>
+      </h2>
+      <div class="lang-de">
+        <p>Diese Website wird über <strong>GitHub Pages</strong> bereitgestellt, einen Dienst der GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (bzw. für Nutzer im EWR: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).</p>
+        <p>Beim Aufruf dieser Website erfasst GitHub automatisiert technische Verbindungsdaten (sogenannte Server-Logfiles), darunter Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs, Browsertyp sowie das verwendete Betriebssystem. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und stabilen Bereitstellung der Website). GitHub ist unter dem EU-U.S. Data Privacy Framework zertifiziert.</p>
+      </div>
+      <div class="lang-en">
+        <p>This website is hosted via <strong>GitHub Pages</strong>, a service provided by GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA (for EEA users: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Netherlands).</p>
+        <p>When you visit this website, GitHub automatically collects technical connection data (server log files), including your IP address, date and time of access, browser type, and operating system. Processing is based on Art. 6 (1) (f) GDPR (legitimate interest in secure and reliable website delivery). GitHub is certified under the EU-U.S. Data Privacy Framework.</p>
+      </div>
+    </div>
 
-<h3>4. Datenverarbeitung in der Desktop-Software („Kraken Grid & Momentum Bot“)</h3>
-<p>Die angebotene Windows-Desktop-Anwendung arbeitet nach dem Prinzip der <strong>100 % lokalen Datenhaltung</strong>:</p>
-<ul>
-    <li><strong>Keine eigenen Server:</strong> Der Anbieter betreibt keine Cloud-Datenbanken zur Speicherung Ihrer Handelsdaten.</li>
-    <li><strong>Lokale Speicherung:</strong> Ihre Kraken-API-Schlüssel, Einstellungen, Handelsprotokolle und CSV-Dateien werden ausschließlich lokal auf Ihrem eigenen Computer gespeichert.</li>
-    <li><strong>Direkte Börsenverbindung:</strong> Für den Abruf von Marktdaten und die Ausführung von Orders kommuniziert die Software direkt von Ihrem PC aus mit den Schnittstellen der Kryptobörse Kraken (Payward Inc.).</li>
-    <li><strong>Lizenz- & Update-Prüfung:</strong> Zur Aktivierung der Starter- oder Pro-Lizenz wird Ihr Lizenzschlüssel einmalig verschlüsselt (HTTPS) über einen Cloudflare-Worker abgeglichen. Beim Start sucht die App zudem über die GitHub-API nach neuen Software-Updates, wobei technisch bedingt Ihre IP-Adresse an GitHub übermittelt wird (Art. 6 Abs. 1 lit. b und lit. f DSGVO).</li>
-</ul>
+    <!-- 3. Kaufabwicklung über Stripe -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">3. Kaufabwicklung über Stripe (Starter- oder Pro-Lizenz)</span>
+        <span class="lang-en">3. Payment Processing via Stripe (Starter or Pro License)</span>
+      </h2>
+      <div class="lang-de">
+        <p>Für den Erwerb der Starter- oder Pro-Lizenz nutzen wir den Zahlungsdienstleister <strong>Stripe</strong> (Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Irland). Wenn Sie auf den Button zum Kauf der Starter- oder Pro-Lizenz klicken, werden Sie auf eine externe Bezahlseite (Stripe Checkout) weitergeleitet.</p>
+        <p>Dort werden Ihre Zahlungsdaten sowie Ihre E-Mail-Adresse (zur Zustellung der Rechnung und Zuordnung der Lizenz) direkt durch Stripe verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Wir selbst speichern auf dieser Website keine Kreditkarten- oder Bankdaten. Weitere Informationen finden Sie in der Datenschutzerklärung von Stripe: <a href="https://stripe.com" target="_blank" rel="noopener" class="ext-link">https://stripe.com</a>.</p>
+      </div>
+      <div class="lang-en">
+        <p>To purchase the Starter or Pro license, we use the payment service provider <strong>Stripe</strong> (Stripe Payments Europe, Ltd., 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, Ireland). When you click the button to purchase a Starter or Pro license, you are redirected to an external payment page (Stripe Checkout).</p>
+        <p>There, your payment details and email address (for invoice delivery and license assignment) are processed directly by Stripe. The legal basis is Art. 6 (1) (b) GDPR (performance of a contract). We do not store any credit card or bank details on this website. More information can be found in Stripe's Privacy Policy: <a href="https://stripe.com" target="_blank" rel="noopener" class="ext-link">https://stripe.com</a>.</p>
+      </div>
+    </div>
 
-<h3>5. Kontaktaufnahme per E-Mail</h3>
-<p>Wenn Sie uns per E-Mail kontaktieren, werden Ihre Angaben inklusive der von Ihnen angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert (Art. 6 Abs. 1 lit. b DSGVO). Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+    <!-- 4. Datenverarbeitung in der Desktop-Software -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">4. Datenverarbeitung in der Desktop-Software („Kraken Grid &amp; Momentum Bot“)</span>
+        <span class="lang-en">4. Data Processing in the Desktop Software ("Kraken Grid &amp; Momentum Bot")</span>
+      </h2>
+      <div class="lang-de">
+        <p>Die angebotene Windows-Desktop-Anwendung arbeitet nach dem Prinzip der <strong>100 % lokalen Datenhaltung</strong>:</p>
+        <ul>
+          <li><strong>Keine eigenen Server:</strong> Der Anbieter betreibt keine Cloud-Datenbanken zur Speicherung Ihrer Handelsdaten.</li>
+          <li><strong>Lokale Speicherung:</strong> Ihre Kraken-API-Schlüssel, Einstellungen, Handelsprotokolle und CSV-Dateien werden ausschließlich lokal auf Ihrem eigenen Computer gespeichert.</li>
+          <li><strong>Direkte Börsenverbindung:</strong> Für den Abruf von Marktdaten und die Ausführung von Orders kommuniziert die Software direkt von Ihrem PC aus mit den Schnittstellen der Kryptobörse Kraken (Payward Inc.).</li>
+          <li><strong>Lizenz- &amp; Update-Prüfung:</strong> Zur Aktivierung der Starter- oder Pro-Lizenz wird Ihr Lizenzschlüssel einmalig verschlüsselt (HTTPS) über einen Cloudflare-Worker abgeglichen. Beim Start sucht die App zudem über die GitHub-API nach neuen Software-Updates, wobei technisch bedingt Ihre IP-Adresse an GitHub übermittelt wird (Art. 6 Abs. 1 lit. b und lit. f DSGVO).</li>
+        </ul>
+      </div>
+      <div class="lang-en">
+        <p>The Windows desktop application operates strictly on the principle of <strong>100% local data storage</strong>:</p>
+        <ul>
+          <li><strong>No Provider Servers:</strong> The provider does not operate any cloud databases to store your trading data.</li>
+          <li><strong>Local Storage:</strong> Your Kraken API keys, settings, trade logs, and CSV export files are stored exclusively locally on your own computer.</li>
+          <li><strong>Direct Exchange Connection:</strong> To retrieve market data and execute orders, the software communicates directly from your PC with the official APIs of Kraken (Payward Inc.).</li>
+          <li><strong>License &amp; Update Verification:</strong> To activate a Starter or Pro license, your license key is verified once via an encrypted (HTTPS) Cloudflare Worker. On startup, the app also checks the GitHub API for software updates, which technically transmits your IP address to GitHub (Art. 6 (1) (b) and (f) GDPR).</li>
+        </ul>
+      </div>
+    </div>
 
-<h3>6. Cookies & Analyse-Tools</h3>
-<p>Diese Website verwendet <strong>keine Tracking-Cookies</strong> und keine externen Analyse- oder Werbedienste (wie Google Analytics).</p>
+    <!-- 5. Kontaktaufnahme per E-Mail -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">5. Kontaktaufnahme per E-Mail</span>
+        <span class="lang-en">5. Contact via Email</span>
+      </h2>
+      <div class="lang-de">
+        <p>Wenn Sie uns per E-Mail kontaktieren, werden Ihre Angaben inklusive der von Ihnen angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert (Art. 6 Abs. 1 lit. b DSGVO). Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+      </div>
+      <div class="lang-en">
+        <p>If you contact us by email, your inquiry and contact details will be stored by us for the purpose of processing your request and handling follow-up questions (Art. 6 (1) (b) GDPR). We will not share this data without your consent.</p>
+      </div>
+    </div>
 
-<h3>7. Ihre Rechte als betroffene Person</h3>
-<p>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten (Art. 15 DSGVO), deren Herkunft und Empfänger und den Zweck der Datenverarbeitung sowie gegebenenfalls ein Recht auf Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO) oder Einschränkung der Verarbeitung (Art. 18 DSGVO). Zudem steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde (Bayerisches Landesamt für Datenschutzaufsicht – BayLDA) zu.</p>
+    <!-- 6. Cookies & Analyse-Tools -->
+    <div class="section-card">
+      <h2>
+        <span class="lang-de">6. Cookies &amp; Analyse-Tools</span>
+        <span class="lang-en">6. Cookies &amp; Analytics Tools</span>
+      </h2>
+      <div class="lang-de">
+        <p>Diese Website verwendet <strong>keine Tracking-Cookies</strong> und keine externen Analyse- oder Werbedienste (wie Google Analytics).</p>
+      </div>
+      <div class="lang-en">
+        <p>This website uses <strong>no tracking cookies</strong> and no external analytics or advertising services (such as Google Analytics).</p>
+      </div>
+    </div>
+
+    <footer>
+      KryptoBot Pro by Geolars • Lars Georgi • Regina-Ullmann-Str. 69, 81927 München
+    </footer>
+  </div>
+
+  <script>
+    let currentLang = 'de';
+    function toggleLang() {
+      currentLang = currentLang === 'de' ? 'en' : 'de';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('.lang-de').forEach(el => {
+        el.style.display = currentLang === 'de' ? '' : 'none';
+      });
+      document.querySelectorAll('span.lang-en').forEach(el => {
+        el.style.display = currentLang === 'en' ? 'inline' : 'none';
+      });
+      document.querySelectorAll('div.lang-en').forEach(el => {
+        el.style.display = currentLang === 'en' ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
+
