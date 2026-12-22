@@ -250,21 +250,15 @@
                 <li><strong>PAUSE:</strong> Der Bot ist komplett pausiert (auch automatisch direkt nach dem Wechsel in den Echt-Modus).</li>
             </ul>
 
+
             <h3>Badges in der Markt-Scanner-Tabelle</h3>
             <ul>
-                <li><span class="badge badge-ok">GRID OK</span> Trend und Spread passen. Der Bot kauft automatisch, sobald der Kurs mindestens <strong>0,25 % unter sein 1-Stunden-Hoch</strong> zurücksetzt (Dip-Schutz).</li>
-                <li><span class="badge badge-wait">WAIT</span> Die Marktbedingungen für diesen Coin sind aktuell ungünstig (Abwärtstrend, hoher Spread oder zu geringe Schwankung). Der Bot schützt Ihr Kapital.</li>
-                <li><span class="badge badge-mom">⚡ LIFT</span> Ausbruchs-Signal! Starker 15-Minuten-Anstieg mit mindestens 1,8-fachem Handelsvolumen. Im Pro- und Demo-Modus kauft das Momentum-Modul sofort ein.</li>
+                <li><span class="badge badge-ok">GRID OK</span> Trend, Spread und Rücksetzer passen (<strong>RSI(14) ≤ 48</strong> und mindestens <strong>0,15 % unter dem EMA-20</strong>). Der Bot ist bereit für den nächsten sicheren Einstieg.</li>
+                <li><span class="badge badge-lock">📉 PULLBACK</span> Der übergeordnete Trend stimmt, aber der Kurs befindet sich noch zu nah am lokalen Hochpunkt. Der Bot wartet auf einen echten Rücksetzer, um nicht am Top einzukaufen.</li>
+                <li><span class="badge badge-lock">⏳ 45m</span> Nach einem erfolgreichen Verkauf pausiert der Coin standardmäßig <strong>45 Minuten</strong> (nach einem Stop-Loss <strong>90 Minuten</strong>), bevor er erneut gekauft wird – das verhindert sofortige Nachkäufe in eine erschöpfte Kursbewegung.</li>
+                <li><span class="badge badge-lock">WAIT</span> Die Marktbedingungen für diesen Coin sind aktuell ungünstig (Abwärtstrend, hoher Spread oder zu geringe Schwankung). Der Bot schützt Ihr Kapital.</li>
+                <li><span class="badge badge-mom">⚡ LIFT</span> Ausbruchs-Signal! Starker 15-Minuten-Anstieg mit mindestens 1,8-fachem Handelsvolumen. Im Pro-, Starter- und Demo-Modus kauft das Momentum-Modul (sofern aktiviert) sofort ein.</li>
             </ul>
-
-            <h3>Symbole bei gehaltenen Paketen &amp; Aktivitäten</h3>
-            <ul>
-                <li><span class="badge badge-buy">GRID</span> / <span class="badge badge-mom">⚡ MOMENTUM</span> Zeigt an, welche Strategie das Paket eröffnet hat.</li>
-                <li><span class="badge badge-stop">SYNC_UEBERNAHME</span> Kennzeichnet in den Aktivitäten Coins, die auf Ihrem Kraken-Konto lagen und vom <strong>Wallet-Sync</strong> automatisch in die Verwaltung des Bots übernommen wurden.</li>
-                <li><strong>▲ / ▬ / ▼ (Tendenz):</strong> Zeigt die kurzfristige Kursrichtung der letzten Sekunden an.</li>
-                <li><span class="badge badge-stop">🛑 Shut Down</span> Storniert eine eventuell offene Limit-Verkaufsorder auf Kraken und führt einen sofortigen Markt-Notverkauf des Pakets durch.</li>
-            </ul>
-        </div>
 
         <div class="section">
             <h2>4. Häufige Fragen zum Live-Betrieb</h2>
@@ -355,9 +349,11 @@
 
             <h3>Badges in the Market Scanner Table</h3>
             <ul>
-                <li><span class="badge badge-ok">GRID OK</span> Trend and spread are healthy. The bot buys automatically as soon as price pulls back at least <strong>0.25% below its 1-hour high</strong> (dip protection).</li>
-                <li><span class="badge badge-wait">WAIT</span> Market conditions for this coin are currently unfavorable (downtrend, wide spread, or low volatility). The bot protects your capital.</li>
-                <li><span class="badge badge-mom">⚡ LIFT</span> Breakout signal! Strong 15-minute surge with at least 1.8x average trading volume. Active in Pro and Demo mode.</li>
+                <li><span class="badge badge-ok">GRID OK</span> Trend, spread, and pullback conditions are met (<strong>RSI(14) ≤ 48</strong> and at least <strong>0.15% below the 20-minute EMA</strong>). The bot is ready for a safe entry.</li>
+                <li><span class="badge badge-lock">📉 PULLBACK</span> The overall trend is healthy, but the price is still too close to its local high. The bot waits for a genuine dip to avoid buying at the top.</li>
+                <li><span class="badge badge-lock">⏳ 45m</span> After a profitable sale, the coin enters a <strong>45-minute cooldown</strong> by default (<strong>90 minutes</strong> after a stop-loss) before buying again—preventing immediate re-entries into exhausted price spikes.</li>
+                <li><span class="badge badge-lock">WAIT</span> Market conditions for this coin are currently unfavorable (downtrend, wide spread, or low volatility). The bot protects your capital.</li>
+                <li><span class="badge badge-mom">⚡ LIFT</span> Breakout signal! Strong 15-minute surge with at least 1.8x average trading volume. Active in Pro, Starter, and Demo mode when enabled.</li>
             </ul>
 
             <h3>Held Packages &amp; Activity Badges</h3>
