@@ -376,9 +376,11 @@
         <span class="lang-en">💡 <strong>Fair Upgrade Path:</strong> Start with <strong>Starter (€129.00)</strong> and upgrade directly inside the app anytime for just the <strong>€270.00 difference</strong> to <strong>Pro</strong>!</span>
       </div>
       
-<p style="font-size: 0.85rem; opacity: 0.8; margin-top: 8px;">
-  Hinweis für .AppImage: Nach dem Download einmalig per Rechtsklick → Eigenschaften → „Als Programm ausführen“ erlauben (oder im Terminal: <code>chmod +x KrakenGridMomentumBot-*.AppImage</code>).
-</p>
+<div style="background: rgba(15, 23, 42, 0.85); border: 1px solid #334155; border-radius: 12px; padding: 12px 18px; margin: 14px auto; max-width: 900px; text-align: center; font-size: 13px; color: #cbd5e1; line-height: 1.5;"
+     data-de="🐧 <b>Hinweis für Linux (.AppImage):</b> Nach dem Download einmalig per <i>Rechtsklick → Eigenschaften → „Als Programm ausführen“</i> erlauben (oder im Terminal: <code style='background:#1e293b; border:1px solid #475569; padding:2px 7px; border-radius:5px; color:#38bdf8;'>chmod +x KrakenGridMomentumBot-*.AppImage</code>)."
+     data-en="🐧 <b>Linux (.AppImage) Note:</b> After downloading, allow execution once via <i>Right-click → Properties → &quot;Allow executing file as program&quot;</i> (or in terminal: <code style='background:#1e293b; border:1px solid #475569; padding:2px 7px; border-radius:5px; color:#38bdf8;'>chmod +x KrakenGridMomentumBot-*.AppImage</code>).">
+    🐧 <b>Hinweis für Linux (.AppImage):</b> Nach dem Download einmalig per <i>Rechtsklick → Eigenschaften → „Als Programm ausführen“</i> erlauben (oder im Terminal: <code style="background:#1e293b; border:1px solid #475569; padding:2px 7px; border-radius:5px; color:#38bdf8;">chmod +x KrakenGridMomentumBot-*.AppImage</code>).
+</div>
 
       <!-- WINDOWS SMARTSCREEN HINWEIS UNTER DEN 3 KAUF-FLÄCHEN -->
       <div class="smartscreen-box">
@@ -496,40 +498,26 @@
       </div>
     </section>
 
-    <section class="card" style="margin-bottom: 40px;">
-      <h2 style="margin-bottom: 18px; color: var(--cyan);" data-de="📖 FAQ &amp; Bedienungsanleitung (Schaltflächen &amp; Status)" data-en="📖 FAQ &amp; User Guide (Buttons &amp; Status)">📖 FAQ &amp; Bedienungsanleitung (Schaltflächen &amp; Status)</h2>
-
-      <details style="margin-bottom: 12px; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
-        <summary style="cursor: pointer; font-weight: 700; font-size: 16px;" data-de="Was bedeuten SCAN, WAIT, GRID OK und ⚡ LIFT?" data-en="What do SCAN, WAIT, GRID OK, and ⚡ LIFT mean?">Was bedeuten SCAN, WAIT, GRID OK und ⚡ LIFT?</summary>
-        <p style="margin-top: 8px; color: var(--muted); font-size: 14px;" data-de="SCAN: Prüft alle aktiven Märkte. GRID OK: Trend und Spread sind gesund – der Bot wartet auf einen kleinen Rücksetzer (-0,25 %) unter das 1h-Hoch für einen günstigen Einstieg. ⚡ LIFT: Ausbruchs-Alarm (15m-Anstieg + hohes Volumen) für das Momentum-Modul. WAIT: Alle Paket-Plätze sind belegt oder der Bot wartet auf bessere Marktbedingungen." data-en="SCAN: Checks all active markets. GRID OK: Trend and spread are healthy – the bot waits for a small dip (-0.25%) below the 1h high for a favorable entry. ⚡ LIFT: Breakout alert (15m surge + high volume) for the Momentum module. WAIT: All package slots are full or the bot is waiting for better market conditions.">SCAN: Prüft alle aktiven Märkte. GRID OK: Trend und Spread sind gesund – der Bot wartet auf einen kleinen Rücksetzer (-0,25 %) unter das 1h-Hoch für einen günstigen Einstieg. ⚡ LIFT: Ausbruchs-Alarm (15m-Anstieg + hohes Volumen) für das Momentum-Modul. WAIT: Alle Paket-Plätze sind belegt oder der Bot wartet auf bessere Marktbedingungen.</p>
-      </details>
-
-      <details style="margin-bottom: 12px; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
-        <summary style="cursor: pointer; font-weight: 700; font-size: 16px;" data-de="Was bewirken die oberen Schaltflächen (Betriebsmodus, Demo Reset, Shut Down)?" data-en="What do the main buttons do (Operation Mode, Demo Reset, Shut Down)?">Was bewirken die oberen Schaltflächen (Betriebsmodus, Demo Reset, Shut Down)?</summary>
-        <div class="lang-de" style="margin-top: 8px; color: var(--muted); font-size: 14px;">
-          <p><strong>🟡 DEMO / 🔴 ECHT:</strong> Wechselt zwischen Spielgeld-Test und echtem Kraken-Handel (startet im Echt-Modus sicher in <strong>PAUSE</strong>).</p>
-          <p><strong>🔄 Wallet-Sync:</strong> Gleicht Ihr Kraken-Konto im Echt-Modus sofort ab, storniert verwaiste Kauf-Orders und übernimmt unverwaltete Coins als aktive Pakete.</p>
-          <p><strong>PAUSE / NUR VERKAUFEN:</strong> <strong>PAUSE</strong> stoppt alle Aktionen komplett; <strong>NUR VERKAUFEN</strong> stoppt neue Käufe, verkauft aber offene Pakete regulär weiter.</p>
-          <p><strong>🛑 Shut Down:</strong> Sofortiger Markt-Notverkauf eines einzelnen Pakets.</p>
-          <p><strong>🔄 Demo Reset:</strong> Setzt das Demokonto auf ein neues Startguthaben zurück.</p>
-        </div>
-        <div class="lang-en" style="margin-top: 8px; color: var(--muted); font-size: 14px;">
-          <p><strong>🟡 DEMO / 🔴 LIVE:</strong> Switches between virtual simulation and real Kraken trading (starts safely in <strong>PAUSED</strong> state in Live mode).</p>
-          <p><strong>🔄 Wallet-Sync:</strong> Immediately reconciles your Kraken account in Live mode, cancels orphaned buy orders, and adopts unmanaged coins as active packages.</p>
-          <p><strong>PAUSED / SELL ONLY:</strong> <strong>PAUSED</strong> halts all activity; <strong>SELL ONLY</strong> stops new purchases while continuing to sell existing packages.</p>
-          <p><strong>🛑 Shut Down:</strong> Immediate market emergency sell of an individual package.</p>
-          <p><strong>🔄 Demo Reset:</strong> Resets the demo account to a new starting balance.</p>
-        </div>
-      </details>
-
-      <details style="margin-bottom: 4px;">
-        <summary style="cursor: pointer; font-weight: 700; font-size: 16px;" data-de="Wie funktioniert der Unterschied zwischen Lite, Starter und Pro?" data-en="What is the difference between Lite, Starter, and Pro?">Wie funktioniert der Unterschied zwischen Lite, Starter und Pro?</summary>
-        <p style="margin-top: 8px; color: var(--muted); font-size: 14px;"
-           data-de="Im kostenlosen Demo-Modus erleben Sie alle 8 Start-Coins, bis zu 6 Pakete und das Momentum-Modul (15 %). Im kostenlosen Lite-Echtmodus handeln Sie BTC/EUR &amp; ETH/EUR mit max. 2 Paketen. Mit Starter (129,00 €) schalten Sie 6 Coins, bis zu 6 Pakete und das Momentum-Modul frei. Mit Pro (399,00 € – oder 270,00 € Upgrade von Starter) erhalten Sie alle Kraken-Paare, bis zu 25 Pakete, alle 14 Entwickleroptionen und den § 23 EStG-Steuertresor."
-           data-en="In free Demo Mode, you experience all 8 starter coins, up to 6 packages, and the Momentum module (15%). In free Lite Live Mode, you trade BTC/EUR &amp; ETH/EUR with up to 2 packages. With Starter (€129.00), you unlock 6 coins, up to 6 packages, and the Momentum module. With Pro (€399.00 – or €270.00 upgrade from Starter), you unlock all Kraken pairs, up to 25 packages, all 14 developer options, and the Tax Vault.">
-          Im kostenlosen Demo-Modus erleben Sie alle 8 Start-Coins, bis zu 6 Pakete und das Momentum-Modul (15 %). Im kostenlosen Lite-Echtmodus handeln Sie BTC/EUR &amp; ETH/EUR mit max. 2 Paketen. Mit Starter (129,00 €) schalten Sie 6 Coins, bis zu 6 Pakete und das Momentum-Modul frei. Mit Pro (399,00 € – oder 270,00 € Upgrade von Starter) erhalten Sie alle Kraken-Paare, bis zu 25 Pakete, alle 14 Entwickleroptionen und den § 23 EStG-Steuertresor.
-        </p>
-      </details>
+<div style="background: linear-gradient(145deg, #1e293b, #0f172a); border: 1px solid #38bdf8; border-radius: 16px; padding: 26px 22px; margin: 28px auto; max-width: 900px; text-align: center; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);">
+    <h2 style="margin: 0 0 8px 0; color: #38bdf8; font-size: 21px;"
+        data-de="📖 Ausführliche FAQ &amp; Bedienungsanleitung"
+        data-en="📖 Detailed FAQ &amp; User Manual">
+        📖 Ausführliche FAQ &amp; Bedienungsanleitung
+    </h2>
+    <p style="margin: 0 auto 18px auto; max-width: 640px; color: #94a3b8; font-size: 14px; line-height: 1.5;"
+       data-de="Alle Schaltflächen, Scanner-Symbole, Sicherheitsregeln und sämtliche 21 Pro-Entwickleroptionen im Detail erklärt."
+       data-en="All buttons, scanner badges, safety rules, and all 21 Pro developer options explained in detail.">
+        Alle Schaltflächen, Scanner-Symbole, Sicherheitsregeln und sämtliche 21 Pro-Entwickleroptionen im Detail erklärt.
+    </p>
+    <a href="faq.html"
+       style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0284c7, #2563eb); color: #ffffff; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 15px; border: 1px solid #38bdf8; box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35); transition: transform 0.15s ease;"
+       onmouseover="this.style.transform='translateY(-2px)'"
+       onmouseout="this.style.transform='translateY(0)'"
+       data-de="📖 Ausführliche FAQ &amp; Bedienungsanleitung öffnen →"
+       data-en="📖 Open Detailed FAQ &amp; User Manual →">
+        📖 Ausführliche FAQ &amp; Bedienungsanleitung öffnen →
+    </a>
+</div>
     </section>
 
     <div class="risk-box"
@@ -541,7 +529,6 @@
     <footer>
       <p style="margin-bottom: 12px;">
         <a href="datenschutzerklaerung.html" style="color: #38bdf8; font-weight: 700; text-decoration: none;" data-de="🔒 Datenschutzerklärung öffnen" data-en="🔒 Open Privacy Policy">🔒 Datenschutzerklärung öffnen</a><br />
-        <a href="faq.html" style="color: #38bdf8; font-weight: 700; text-decoration: none;" data-de="📖 Ausführliche FAQ &amp; Bedienungsanleitung öffnen" data-en="📖 Open Full FAQ &amp; User Guide">📖 Ausführliche FAQ &amp; Bedienungsanleitung öffnen</a>
       </p>
       <strong>Impressum / Legal Notice:</strong><br />
       KryptoBot Pro by Geolars • Inhaber: Lars Georgi • Regina-Ullmann-Str. 69, 81927 München, Deutschland<br />
