@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support & Kontakt – Kraken Grid & Momentum Bot</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 18px; }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+  .btn-top { background: #1e293b; color: #f8fafc; border: 2px solid #64748b; padding: 8px 13px; border-radius: 10px; font-weight: bold; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .btn-top:hover { background: #334155; }
+  .box { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
+  h1 { margin: 0 0 6px 0; color: #38bdf8; font-size: 22px; display: flex; align-items: center; gap: 8px; }
+  .sub { font-size: 13px; color: #94a3b8; margin-bottom: 18px; line-height: 1.5; }
+  .cfg-label { font-size: 13px; color: #94a3b8; display: block; margin: 14px 0 6px 0; font-weight: 600; }
+  .cfg-input { width: 100%; box-sizing: border-box; padding: 11px 13px; background: #0f172a; color: #e2e8f0; border: 1px solid #475569; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  .cfg-input:focus { outline: none; border-color: #38bdf8; }
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 540px) { .row-2 { grid-template-columns: 1fr; } }
+  .btn-save { margin-top: 18px; width: 100%; background: #16a34a; color: white; border: none; padding: 12px 18px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 15px; transition: 0.2s; }
+  .btn-save:hover { background: #15803d; }
+  .btn-save:disabled { background: #475569; cursor: not-allowed; }
+  .warn-box { margin-top: 16px; background: #0f172a; border: 1px solid #f59e0b; border-radius: 10px; padding: 11px 14px; font-size: 12px; color: #fcd34d; line-height: 1.5; }
+  .status-box { display: none; margin-top: 16px; padding: 14px; border-radius: 10px; font-size: 14px; font-weight: bold; line-height: 1.5; }
+  .status-ok { background: rgba(22, 163, 74, 0.18); border: 1px solid #22c55e; color: #86efac; }
+  .status-err { background: rgba(220, 38, 38, 0.18); border: 1px solid #ef4444; color: #fca5a5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="faq.html" class="btn-top">← <span data-i18n="backFaq">Zurück zur FAQ & Anleitung</span></a>
+    <button id="langBtn" class="btn-top" onclick="toggleLang()">🌐 DE</button>
+  </div>
+
+  <div class="box">
+    <h1>📩 <span data-i18n="title">Support & Kontakt</span></h1>
+    <div class="sub" data-i18n="subtitle">Wählen Sie bitte vorab das passende Thema aus, damit wir Ihre Anfrage schnell bearbeiten können.</div>
+
+    <form id="supportForm" onsubmit="submitSupport(event)">
+      <label class="cfg-label" for="topic" data-i18n="lblTopic">1. Thema auswählen *</label>
+      <select id="topic" class="cfg-input" required>
+        <option value="" disabled selected data-i18n="optPlaceholder">Bitte Thema wählen...</option>
+        <option value="Lizenz & Freischaltung (Starter / Pro)" data-i18n="optLicense">💎 Lizenz & Freischaltung (Starter / Pro)</option>
+        <option value="Kraken API-Verbindung & Einrichtung" data-i18n="optApi">🔗 Kraken API-Verbindung & Einrichtung</option>
+        <option value="Technisches Problem / Fehler" data-i18n="optBug">🛠️ Technisches Problem / Fehler melden</option>
+        <option value="Frage zur Strategie / Einstellungen" data-i18n="optStrat">⚙️ Frage zur Strategie / Einstellungen</option>
+        <option value="Sonstiges Anliegen" data-i18n="optOther">💬 Sonstiges Anliegen</option>
+      </select>
+
+      <div class="row-2">
+        <div>
+          <label class="cfg-label" for="email" data-i18n="lblEmail">2. Ihre E-Mail für Rückfragen *</label>
+          <input id="email" class="cfg-input" type="email" placeholder="name@beispiel.de" required>
+        </div>
+        <div>
+          <label class="cfg-label" for="tier" data-i18n="lblTier">3. Edition / Version (optional)</label>
+          <input id="tier" class="cfg-input" type="text" placeholder="z. B. v2.4.1 – Starter / Pro">
+        </div>
+      </div>
+
+      <label class="cfg-label" for="message" data-i18n="lblMsg">4. Ihre Nachricht *</label>
+      <textarea id="message" class="cfg-input" rows="5" placeholder="Beschreiben Sie Ihr Anliegen möglichst genau..." required></textarea>
+
+      <!-- Unsichtbarer Spam-Schutz (Honeypot) -->
+      <input type="text" id="website" style="display:none;" tabindex="-1" autocomplete="off">
+
+      <button id="submitBtn" type="submit" class="btn-save">📨 <span data-i18n="btnSend">Anfrage absenden</span></button>
+    </form>
+
+    <div id="statusBox" class="status-box"></div>
+
+    <div class="warn-box" data-i18n="secWarn">
+      🔒 Sicherheitshinweis: Bitte tragen Sie hier <b>niemals</b> Ihren Kraken Private Key (API Secret) ein! Unser Support benötigt diesen niemals.
+    </div>
+  </div>
+</div>
+
+<script>
+  const WORKER_SUPPORT_URL = 'https://workers.dev';
+  let lang = 'de';
+
+  const DICT = {
+    de: {
+      backFaq: 'Zurück zur FAQ & Anleitung',
+      title: 'Support & Kontakt',
+      subtitle: 'Wählen Sie bitte vorab das passende Thema aus, damit wir Ihre Anfrage schnell bearbeiten können.',
+      lblTopic: '1. Thema auswählen *',
+      optPlaceholder: 'Bitte Thema wählen...',
+      optLicense: '💎 Lizenz & Freischaltung (Starter / Pro)',
+      optApi: '🔗 Kraken API-Verbindung & Einrichtung',
+      optBug: '🛠️ Technisches Problem / Fehler melden',
+      optStrat: '⚙️ Frage zur Strategie / Einstellungen',
+      optOther: '💬 Sonstiges Anliegen',
+      lblEmail: '2. Ihre E-Mail für Rückfragen *',
+      lblTier: '3. Edition / Version (optional)',
+      lblMsg: '4. Ihre Nachricht *',
+      btnSend: 'Anfrage absenden',
+      secWarn: '🔒 Sicherheitshinweis: Bitte tragen Sie hier niemals Ihren Kraken Private Key (API Secret) ein! Unser Support benötigt diesen niemals.',
+      sending: '⏳ Sende Anfrage...',
+      okMsg: '✅ Vielen Dank! Ihre Anfrage wurde erfolgreich übermittelt. Wir melden uns in Kürze per E-Mail bei Ihnen.',
+      errMsg: '❌ Fehler beim Senden. Bitte versuchen Sie es gleich noch einmal.'
+    },
+    en: {
+      backFaq: 'Back to FAQ & User Guide',
+      title: 'Support & Contact',
+      subtitle: 'Please select a topic below so we can route and answer your request quickly.',
+      lblTopic: '1. Select Topic *',
+      optPlaceholder: 'Please select a topic...',
+      optLicense: '💎 License & Activation (Starter / Pro)',
+      optApi: '🔗 Kraken API Connection & Setup',
+      optBug: '🛠️ Technical Issue / Bug Report',
+      optStrat: '⚙️ Strategy / Settings Question',
+      optOther: '💬 Other Inquiry',
+      lblEmail: '2. Your Email Address *',
+      lblTier: '3. Edition / Version (optional)',
+      lblMsg: '4. Your Message *',
+      btnSend: 'Send Inquiry',
+      secWarn: '🔒 Security Notice: NEVER enter your Kraken Private Key (API Secret) here! Our support team will never ask for it.',
+      sending: '⏳ Sending inquiry...',
+      okMsg: '✅ Thank you! Your inquiry has been received. We will reply via email shortly.',
+      errMsg: '❌ Failed to send. Please try again in a moment.'
+    }
+  };
+
+  function toggleLang() {
+    lang = lang === 'de' ? 'en' : 'de';
+    document.getElementById('langBtn').innerText = lang === 'de' ? '🌐 DE' : '🌐 EN';
+    const d = DICT[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (d[k]) el.innerText = d[k];
+    });
+  }
+
+  async function submitSupport(e) {
+    e.preventDefault();
+    if (document.getElementById('website').value) return; // Bot-Filter
+
+    const btn = document.getElementById('submitBtn');
+    const box = document.getElementById('statusBox');
+    const d = DICT[lang];
+
+    btn.disabled = true;
+    box.style.display = 'block';
+    box.className = 'status-box';
+    box.innerText = d.sending;
+
+    try {
+      const res = await fetch(WORKER_SUPPORT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          topic: document.getElementById('topic').value,
+          email: document.getElementById('email').value.trim(),
+          tier: document.getElementById('tier').value.trim(),
+          message: document.getElementById('message').value.trim()
+        })
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      box.className = 'status-box status-ok';
+      box.innerText = d.okMsg;
+      document.getElementById('supportForm').reset();
+    } catch (err) {
+      box.className = 'status-box status-err';
+      box.innerText = d.errMsg;
+    } finally {
+      btn.disabled = false;
+    }
+  }
+</script>
+</body>
+</html>
