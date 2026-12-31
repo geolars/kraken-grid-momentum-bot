@@ -2,7 +2,7 @@
 
 Windows-Desktop-App für automatisierten Krypto-Handel auf Kraken – komplett lokal auf dem eigenen Rechner, ohne Abo und ohne Cloud-Abhängigkeit.
 
-🌐 **[Zur Projekt-Website](https://geolars.github.io/kraken-grid-momentum-bot/)** | 📥 **[Windows-Setup laden](https://github.com)** | 📖 **[Anleitung & FAQ]([https://github.io](https://geolars.github.io/kraken-grid-momentum-bot/faq.html])**
+🌐 **[Zur Projekt-Website](https://geolars.github.io/kraken-grid-momentum-bot/)** | 📥 **[Windows-Setup laden](https://github.com)** | 📖 **[Anleitung & FAQ](https://github.io]https://geolars.github.io/kraken-grid-momentum-bot/faq.html)**
 
 ![Live-Dashboard Vorschau](dashboard-preview.png)
 
@@ -22,7 +22,7 @@ Windows-Desktop-App für automatisierten Krypto-Handel auf Kraken – komplett l
 
 ## 💻 Installation unter Windows
 
-1. Lade die aktuelle `.exe`-Datei über die [GitHub Releases]([https://github.com](https://github.com/geolars/kraken-grid-momentum-bot/releases/)) herunter.
+1. Lade die aktuelle `.exe`-Datei über die [GitHub Releases]([https://github.com](https://github.com/geolars/kraken-grid-momentum-bot/releases/) herunter.
 2. Falls Windows SmartScreen erscheint, wähle **Weitere Informationen** und klicke auf **Trotzdem ausführen**.
 3. Starte die Anwendung – sie öffnet sich zunächst sicher im Demo-Modus.
 
